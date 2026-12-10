@@ -1,16 +1,26 @@
-<!-- Save this as README.md inside a NEW public repo named exactly: Mahendra0727 -->
+<!-- Mahendra Jaiswal | GitHub Profile README -->
 
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Mahendra%20Jaiswal&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=50)
+![Mahendra Jaiswal Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=220&section=header&text=Mahendra%20Jaiswal&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer&descAlignY=60&descSize=18)
 
-**Software Engineer | Full Stack & Backend**
+<h2>Hi there, I'm Mahendra Jaiswal 👋</h2>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2C9CF0&center=true&vCenter=true&width=620&lines=Hi+there!+I+am+Mahendra;Software+Engineer+with+2%2B+years+of+experience;Building+scalable+backend+services+and+REST+APIs;NIT+Agartala+2024+-+Always+learning+and+shipping)](https://github.com/Mahendra0727)
+<h3>Software Engineer | Full Stack & Backend Development</h3>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahendra-jaiswal/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mahendra0727)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahendrajaiswal.nita@gmail.com)
+<a href="https://www.linkedin.com/in/mahendra-jaiswal/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/Mahendra0727">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="mailto:mahendrajaiswal.nita@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Mahendra0727&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
 
 </div>
 
@@ -18,64 +28,133 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Software Engineer with 2+ years of experience** building production web applications and backend services. At **Softserve Global** in Bengaluru, I work on an HRMS product using **Node.js, JavaScript, Java Spring Boot, React and TypeScript**, backed by **PostgreSQL, MongoDB and Redis**, supporting **200+ concurrent users**.
+I'm a **Software Engineer with 2+ years of experience** building production-ready web applications, backend services, and REST APIs.
 
-- ⚙️ **Performance:** Reduced API response times by optimizing database queries and data-access patterns
-- 🔐 **Security:** Build secure REST APIs with **JWT authentication and RBAC**
-- 🛠 **Reliability:** Debug production issues through log analysis, API debugging and database troubleshooting, helping maintain **Good availability**
-- ☁️ **Cloud and DevOps:** Containerize services with **Docker** and deploy on **AWS (EC2, RDS, S3)**
-- 🎨 **Frontend roots:** Started as a Frontend Developer Intern at aNumak & Company, building reusable React and TypeScript components that cut duplicated UI logic.
-- 🎓 B.Tech in Chemical Engineering, **NIT Agartala (2024)**, CGPA 8.54/10
-- 🤖 Currently exploring AI and building projects around it
-- 📫 Open to connect on [LinkedIn](https://www.linkedin.com/in/mahendra-jaiswal/)
+Currently working at **SoftServe Global**, where I contribute to an HRMS product using modern backend and frontend technologies.
+
+- 💼 **Experience:** 2+ years in software development.
+- ⚙️ **Backend:** Node.js, Express.js, Java, Spring Boot.
+- 🎨 **Frontend:** React.js, JavaScript, TypeScript.
+- 🗄️ **Databases:** PostgreSQL, MongoDB, MySQL, Redis.
+- 🔐 **Security:** JWT Authentication and Role-Based Access Control.
+- ☁️ **Cloud & DevOps:** Docker and AWS (EC2, RDS, S3).
+- 🚀 **Engineering:** REST API development, database optimization and production debugging.
+- 🎓 **Education:** B.Tech, NIT Agartala (2024) | CGPA: 8.54/10.
+- 🤖 **Currently Exploring:** AI-powered development and intelligent applications.
 
 ---
 
-## 🛠 Tech Stack
+## 🛠️ Tech Stack
 
-<div align="center">
+### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=java,javascript,typescript,cpp" alt="Programming Languages"/>
+</p>
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+### Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=react,html,css" alt="Frontend Technologies"/>
+</p>
 
-</div>
+### Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,spring" alt="Backend Technologies"/>
+</p>
+
+### Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis" alt="Databases"/>
+</p>
+
+### Cloud, DevOps & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,git,github,postman,vscode" alt="Cloud and Developer Tools"/>
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Description | Stack |
-| ------- | ----------- | ----- |
-| [CRUD Application](https://github.com/Mahendra0727/crudapplication) | Full-stack CRUD app with a React frontend and Spring Boot + MySQL backend | React, Spring Boot, MySQL |
-| [File Sharing App](https://github.com/Mahendra0727/File-sharing-App) | App for sharing files between users | JavaScript, Node.js |
-| [Weather App](https://github.com/Mahendra0727/Weather-App) | Shows live weather for any city | HTML, CSS, JavaScript |
-| [Access Chemical Club](https://github.com/Mahendra0727/access-chemicalclub) | Website built for the chemical club | HTML, CSS |
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🧩 CRUD Application</h3>
+      <p>Full-stack application with a React frontend and Spring Boot backend.</p>
+      <b>Technologies:</b> React, Spring Boot, MySQL
+      <br/><br/>
+      <a href="https://github.com/Mahendra0727/crudapplication">View Repository →</a>
+    </td>
+    <td width="50%">
+      <h3>📁 File Sharing App</h3>
+      <p>Application designed to enable file sharing between users.</p>
+      <b>Technologies:</b> JavaScript, Node.js
+      <br/><br/>
+      <a href="https://github.com/Mahendra0727/File-sharing-App">View Repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>🌦️ Weather App</h3>
+      <p>Weather application displaying weather information for different cities.</p>
+      <b>Technologies:</b> HTML, CSS, JavaScript
+      <br/><br/>
+      <a href="https://github.com/Mahendra0727/Weather-App">View Repository →</a>
+    </td>
+    <td width="50%">
+      <h3>⚗️ Access Chemical Club</h3>
+      <p>Website developed for the Chemical Engineering Club.</p>
+      <b>Technologies:</b> HTML, CSS
+      <br/><br/>
+      <a href="https://github.com/Mahendra0727/access-chemicalclub">View Repository →</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 📊 GitHub Stats
+## 🔥 GitHub Contribution Streak
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Mahendra0727&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahendra0727&layout=compact&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/Mahendra0727">
+  <img src="https://streak-stats.demolab.com?user=Mahendra0727&theme=tokyonight&hide_border=true&border_radius=12" width="90%" alt="Mahendra's GitHub Contribution Streak"/>
+</a>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Mahendra0727&theme=tokyonight&hide_border=true" />
+<br/>
+
+*Consistency is the key to growth — one contribution at a time!*
+
+</div>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Mahendra0727&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahendra0727&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages"/>
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mahendra0727&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Activity"/>
+
+</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Mahendra0727&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub Profile Trophies"/>
 
 </div>
 
@@ -83,8 +162,16 @@ I'm a **Software Engineer with 2+ years of experience** building production web 
 
 <div align="center">
 
-⭐ If you like my work, drop a star on any of my repos!
+### 💬 Let's Connect and Build Something Great!
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer)
+<a href="https://www.linkedin.com/in/mahendra-jaiswal/">LinkedIn</a> •
+<a href="https://github.com/Mahendra0727">GitHub</a> •
+<a href="mailto:mahendrajaiswal.nita@gmail.com">Email</a>
+
+<br/><br/>
+
+⭐ If you like my work, consider giving my repositories a star!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=110&section=footer" width="100%" alt="Footer"/>
 
 </div>
